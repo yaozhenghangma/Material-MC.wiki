@@ -2,7 +2,7 @@
 You can choose version of Boost to download in its [website](https://boostorg.jfrog.io/artifactory/main/release/).
 
 ## Set compiling Parameters
-For example, you can choose gnu toolchain and python3 to compile Boost.
+For example, you can choose GCC toolchain and python3 to compile Boost.
 ```bash
 ./bootstrap.sh --prefix=$HOME/.local/boost --with-toolset=gcc --with-python=/usr/bin/python3
 ```
