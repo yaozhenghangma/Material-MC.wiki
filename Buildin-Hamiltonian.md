@@ -1,3 +1,3 @@
-The build-in Hamiltonian is the Heisenberg model with 3 axes anisotropy in external magnetic field.
+The buildin Hamiltonian is the Heisenberg model with 3 axes anisotropy in external magnetic field.
 
 <img src="https://latex.codecogs.com/svg.image?\begin{align*}H&space;&=&space;\frac{1}{2}\sum_{ij}J\vec{S_i}\cdot\vec{S_j}&space;\\&space;&&plus;D_1\sum_{i}(S_i^x)^2&plus;D_2\sum_{i}(S_i^y)^2&plus;D_3\sum_{i}(S_i^z)^2\\&space;&-\sum_{i}g_s\mu_B\vec{B}\cdot\vec{S_i}\end{align*}" title="\begin{align*}H &= \frac{1}{2}\sum_{ij}J\vec{S_i}\cdot\vec{S_j} \\ &+D_1\sum_{i}(S_i^x)^2+D_2\sum_{i}(S_i^y)^2+D_3\sum_{i}(S_i^z)^2\\ &-\sum_{i}g_s\mu_B\vec{B}\cdot\vec{S_i}\end{align*}" />
